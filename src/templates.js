@@ -1,0 +1,1 @@
+/* ───────── Şablon motoru: AI'a ulaşılamasa bile her istek bir sonuç verir ───────── */
