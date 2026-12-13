@@ -1,0 +1,1 @@
+/* ───────── Çalışma zamanı: üretilen programlar kum havuzunda (sandbox) çalışır ───────── */
