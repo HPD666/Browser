@@ -1,1 +1,0 @@
-"""src/ klasörünü iki çıktıya birleştirir: tek başına HTML dosyası ve artifact sayfası."""
