@@ -1,1 +1,0 @@
-/* ───────── AI katmanı: birden çok sağlayıcı, sırayla devreye girer ───────── */
